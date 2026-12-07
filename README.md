@@ -7,5 +7,5 @@ cs & informatics @ university of washington.
 
 *always building, always learning.*
 
-# 💻 Tech Stack: python,java,js
+tech stack: python,java,js
 
