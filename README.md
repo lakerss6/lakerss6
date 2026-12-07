@@ -9,4 +9,4 @@ cs & informatics @ university of washington.
 
 # 💻 Tech Stack:
 
-![Tech Stack](https://skillicons.dev/icons?i=ts,py,java,js,vercel,spring,django,nodejs,mongodb,mysql,tensorflow,pytorch,git,github,react)
+![Tech Stack](https://skillicons.dev/icons?i=ts,py,java,js,vercel,django,nodejs,mysql,tensorflow,pytorch)
